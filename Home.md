@@ -7,6 +7,8 @@ https://www.momat.go.jp/am/2022/
 https://www.takeninagawa.com/artists/9644/
 基本的に現状のフォーマットを踏襲する事になるかと思います。
 
+## コンテンツ
+
 コンテンツとしては:
 最初にメインビジュアルと主要な作品画像がスライドがあって、
 
@@ -16,8 +18,11 @@ https://www.takeninagawa.com/artists/9644/
 もし、ごちゃごちゃしそうであればテキストにリンクを貼る、
 でもいい気がします。
 
+
+## SNS
 次に展覧会のTwitterアカウントの埋め込み、
 そしてTwitter とIGのロゴでそれぞれのアカウントに行けるようにします。
+[SO_MOMAT_Web.pdf](https://github.com/ruiishiguro/shinro-ohtake/files/9099529/SO_MOMAT_Web.pdf)
 
 最後にグッズ、
 サムネイルで10点くらい(グッズの画像は9月末くらいに出来る予定です)
