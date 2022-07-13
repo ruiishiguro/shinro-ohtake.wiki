@@ -22,7 +22,6 @@ https://www.takeninagawa.com/artists/9644/
 ## SNS
 次に展覧会のTwitterアカウントの埋め込み、
 そしてTwitter とIGのロゴでそれぞれのアカウントに行けるようにします。
-[SO_MOMAT_Web.pdf](https://github.com/ruiishiguro/shinro-ohtake/files/9099529/SO_MOMAT_Web.pdf)
 
 最後にグッズ、
 サムネイルで10点くらい(グッズの画像は9月末くらいに出来る予定です)
@@ -33,3 +32,4 @@ ECサイトでも販売するようなので、そのリンク
 こちらで作ったざっくりとしたレイアウトは
 添付ファイルよりご確認いただけます。
 
+[SO_MOMAT_Web.pdf](https://github.com/ruiishiguro/shinro-ohtake/files/9099529/SO_MOMAT_Web.pdf)
